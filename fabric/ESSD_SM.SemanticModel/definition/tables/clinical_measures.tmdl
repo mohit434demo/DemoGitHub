@@ -1,0 +1,107 @@
+table clinical_measures
+	lineageTag: fe41ba5b-da05-4a24-9339-4bb8de04cc2c
+	sourceLineageTag: [dbo].[clinical_measures]
+
+	column tpa_key
+		dataType: string
+		lineageTag: 98d6d9b6-5a78-4908-9694-cf94c0ef07d4
+		sourceLineageTag: tpa_key
+		summarizeBy: none
+		sourceColumn: tpa_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column claim_id
+		dataType: string
+		lineageTag: 7ab8222f-a36a-4297-a4c5-42561290e34a
+		sourceLineageTag: claim_id
+		summarizeBy: none
+		sourceColumn: claim_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column policy_id
+		dataType: string
+		lineageTag: 059c78b3-be8f-4989-a6c7-97a296cce003
+		sourceLineageTag: policy_id
+		summarizeBy: none
+		sourceColumn: policy_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column member_id
+		dataType: string
+		lineageTag: e6a4f6c9-f02e-4c42-b2f7-6f5404278a36
+		sourceLineageTag: member_id
+		summarizeBy: none
+		sourceColumn: member_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column plan_type
+		dataType: string
+		lineageTag: 1e28e158-1881-41f7-8857-cc6cb35fbaf4
+		sourceLineageTag: plan_type
+		summarizeBy: none
+		sourceColumn: plan_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_policy_active
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 4d1fc6be-acd7-4454-8761-fe55a17ed62e
+		sourceLineageTag: is_policy_active
+		summarizeBy: none
+		sourceColumn: is_policy_active
+
+		annotation SummarizationSetBy = Automatic
+
+	column billed_amount
+		dataType: double
+		lineageTag: cacf166e-6e6b-461b-8841-7aa3e4bb4070
+		sourceLineageTag: billed_amount
+		summarizeBy: none
+		sourceColumn: billed_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column paid_amount
+		dataType: double
+		lineageTag: e470e72c-b1ae-4481-9f22-75147b8593a5
+		sourceLineageTag: paid_amount
+		summarizeBy: none
+		sourceColumn: paid_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column claim_status
+		dataType: string
+		lineageTag: 1b8435cc-e62d-4842-9af3-5e327d001cd6
+		sourceLineageTag: claim_status
+		summarizeBy: none
+		sourceColumn: claim_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column service_date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: c9002e3d-ddd3-4418-8b1b-40ae2227f395
+		sourceLineageTag: service_date
+		summarizeBy: none
+		sourceColumn: service_date
+
+		annotation SummarizationSetBy = Automatic
+
+	partition clinical_measures = entity
+		mode: directLake
+		source
+			entityName: clinical_measures
+			schemaName: dbo
+			expressionSource: 'DirectLake - ESSD_Lakehouse'
+

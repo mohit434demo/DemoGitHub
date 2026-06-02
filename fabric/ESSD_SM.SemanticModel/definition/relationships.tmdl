@@ -1,0 +1,12 @@
+relationship 30f17266-8efe-b608-f5dc-eb21e1c91f30
+	fromColumn: claims_summary.claim_id
+	toColumn: clinical_measures.claim_id
+
+relationship 4958dfcc-3b0d-7a84-f9f0-6bed5f5e80f4
+	fromColumn: claims_summary.member_id
+	toColumn: member_dim.member_id
+
+relationship 4929ab16-55dc-50be-57ca-8bd8e1448b7b
+	fromColumn: member_dim.tpa_key
+	toColumn: financial_data.tpa_key
+
