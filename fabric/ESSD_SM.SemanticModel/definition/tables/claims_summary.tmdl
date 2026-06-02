@@ -1,0 +1,211 @@
+table claims_summary
+	lineageTag: adb8d998-b040-400c-853d-e29664547fa6
+	sourceLineageTag: [dbo].[claims_summary]
+
+	column tpa_key
+		dataType: string
+		lineageTag: 067ba663-431d-474d-86fb-60d1130c7cdc
+		sourceLineageTag: tpa_key
+		summarizeBy: none
+		sourceColumn: tpa_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column claim_id
+		dataType: string
+		lineageTag: 1d74fcc7-7e04-401e-ad52-da20916ea0b2
+		sourceLineageTag: claim_id
+		summarizeBy: none
+		sourceColumn: claim_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column member_id
+		dataType: string
+		lineageTag: 7f1e4e4a-71be-40a1-9281-cc9ae96f3d7d
+		sourceLineageTag: member_id
+		summarizeBy: none
+		sourceColumn: member_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column member_name
+		dataType: string
+		lineageTag: a9d37a58-05db-4047-86ae-b33495ffe8f4
+		sourceLineageTag: member_name
+		summarizeBy: none
+		sourceColumn: member_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column member_state
+		dataType: string
+		lineageTag: aefd77f8-43b9-46b3-94e3-4e157bfb90e0
+		sourceLineageTag: member_state
+		summarizeBy: none
+		sourceColumn: member_state
+
+		annotation SummarizationSetBy = Automatic
+
+	column provider_id
+		dataType: string
+		lineageTag: 7945b69e-0792-488d-883c-f87551a4165e
+		sourceLineageTag: provider_id
+		summarizeBy: none
+		sourceColumn: provider_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column provider_name
+		dataType: string
+		lineageTag: 31ca670e-13ab-409b-8457-c62359d66e42
+		sourceLineageTag: provider_name
+		summarizeBy: none
+		sourceColumn: provider_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column provider_specialty
+		dataType: string
+		lineageTag: 241c3a84-2ae4-4469-afcf-85eae0fb319b
+		sourceLineageTag: provider_specialty
+		summarizeBy: none
+		sourceColumn: provider_specialty
+
+		annotation SummarizationSetBy = Automatic
+
+	column policy_id
+		dataType: string
+		lineageTag: 89f984b9-1bce-4ffc-9f4f-d227dfa58d1f
+		sourceLineageTag: policy_id
+		summarizeBy: none
+		sourceColumn: policy_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column plan_type
+		dataType: string
+		lineageTag: 2ec640b1-0c97-4791-87ff-549ca11cbdea
+		sourceLineageTag: plan_type
+		summarizeBy: none
+		sourceColumn: plan_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column service_date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 788b8dad-08b0-463c-bece-2d31be76b4db
+		sourceLineageTag: service_date
+		summarizeBy: none
+		sourceColumn: service_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column diagnosis_code
+		dataType: string
+		lineageTag: 1068209d-c75f-450a-b680-bb071ab14123
+		sourceLineageTag: diagnosis_code
+		summarizeBy: none
+		sourceColumn: diagnosis_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column diagnosis_desc
+		dataType: string
+		lineageTag: bce4f223-4ac0-41f0-b526-82293576389f
+		sourceLineageTag: diagnosis_desc
+		summarizeBy: none
+		sourceColumn: diagnosis_desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column procedure_code
+		dataType: int64
+		formatString: 0
+		lineageTag: 239a1d3c-9f83-44e3-bab4-4163793f555f
+		sourceLineageTag: procedure_code
+		summarizeBy: sum
+		sourceColumn: procedure_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column procedure_desc
+		dataType: string
+		lineageTag: cf75bcc0-9542-4932-b91f-97a14bd4feae
+		sourceLineageTag: procedure_desc
+		summarizeBy: none
+		sourceColumn: procedure_desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column billed_amount
+		dataType: double
+		lineageTag: b610b1c7-2882-4cef-84a4-e49aa1815f54
+		sourceLineageTag: billed_amount
+		summarizeBy: sum
+		sourceColumn: billed_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column allowed_amount
+		dataType: double
+		lineageTag: 4a3f6660-9340-498f-8734-6a8868aeee30
+		sourceLineageTag: allowed_amount
+		summarizeBy: sum
+		sourceColumn: allowed_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column paid_amount
+		dataType: double
+		lineageTag: 4ba987a7-ea3c-4707-91e5-f2f796f8f8e3
+		sourceLineageTag: paid_amount
+		summarizeBy: sum
+		sourceColumn: paid_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column member_responsibility
+		dataType: double
+		lineageTag: 1d51d6a1-c301-43a6-925c-ecd7e5c1e02b
+		sourceLineageTag: member_responsibility
+		summarizeBy: sum
+		sourceColumn: member_responsibility
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column claim_status
+		dataType: string
+		lineageTag: 2a2cacfa-0e7d-470d-9a54-e09412286fca
+		sourceLineageTag: claim_status
+		summarizeBy: none
+		sourceColumn: claim_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column days_to_adjudicate
+		dataType: int64
+		formatString: 0
+		lineageTag: 208951ae-c17d-4021-801e-ede0b3353fe9
+		sourceLineageTag: days_to_adjudicate
+		summarizeBy: sum
+		sourceColumn: days_to_adjudicate
+
+		annotation SummarizationSetBy = Automatic
+
+	partition claims_summary = entity
+		mode: directLake
+		source
+			entityName: claims_summary
+			schemaName: dbo
+			expressionSource: 'DirectLake - ESSD_Lakehouse'
+
